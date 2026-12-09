@@ -18,4 +18,32 @@ class Uber{
 			System.out.println(seats[i]);
 		}
 	}
+	
+	static void updateSeats(int seatNumber,String newName){
+		if(seatNumber!=0 && seatNumber<=8 ){
+		int index=seatNumber-1;
+		seats[index]=newName;
+		System.out.println("Your seatNumber is updated");
+		}else{
+			System.out.println("Your seatNumber is not updated");
+		}
+	}
+	
+	static void deleteSeat(int seatNumber){
+		if(seatNumber!=0 && seatNumber<=8 && seatNumber<count && seats[seatNumber-1]!=null){
+			seats[seatNumber-1]=null;
+		System.out.println("Your seat is deleted");
+		}else{
+			System.out.println("Your seat is not deleted");
+		}
+	}
+	
+	static void rename(int seatNumber,String names){
+		if(count<=8){
+			seats[seatNumber]=names;
+			System.out.println("Your Booking is confirmed:"+names);
+		}else{
+			System.out.println("Your Booking is not confirmed");
+		}
+	}
 }
