@@ -11,6 +11,15 @@ class UberRunner{
 		Uber.getBooking("sneha");
 		
 		Uber.getBookedSeats();
+		
+		Uber.updateSeats(5,"Fida");
+		Uber.getBookedSeats();
+		
+		Uber.deleteSeat(6);
+		Uber.getBookedSeats();
+		
+		Uber.rename(3,"Haruu");
+		Uber.getBookedSeats();
 	}
 }
 		
