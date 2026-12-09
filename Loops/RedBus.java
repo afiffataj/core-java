@@ -38,7 +38,7 @@ class RedBus{
 	 }
 	 
 	 static void namingSeats(int seatNumber,String names){ 
-		if(count<=36 && seatNumber>count ){
+		if(count<=36 && seatNumber>count && seatNumber!=0){
 		seats[seatNumber-1]=names;
 		System.out.println("ur seat is booked:"+names);
 	}else{
