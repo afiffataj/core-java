@@ -6,6 +6,15 @@ class MoovitRunner{
 		Moovit.getBooking("Raju");
 		
 		Moovit.getBookedSeats();
+		
+		Moovit.updateSeats(1,"rida");
+		Moovit.getBookedSeats();
+		
+		Moovit.deleteSeat(2);
+		Moovit.getBookedSeats();
+		
+		Moovit.rename(0,"Hari");
+		Moovit.getBookedSeats();
 	}
 }
 		
