@@ -45,6 +45,15 @@ class RedBus{
 		System.out.println("ur seat is not booked");
 	}
 	}
+	
+	static void shiftThenDelete(int seatNumber){ //2
+		
+		int index=seatNumber-1;//1
+		for(int i=index;i<=count-1;i++){
+			seats[i]=seats[i+1];
+		}
+		seats[count-1]=null;
+	}
 }
 
 
