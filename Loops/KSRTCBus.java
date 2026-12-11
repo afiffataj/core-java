@@ -1,10 +1,10 @@
 class KSRTCBus{
 	
-	static String[] seats=new String[39];
+	static String[] seats=new String[20];
 	static int count=0;
 	
 	static void getBooking(String names){
-		if(count<=39){
+		if(count<=20){
 			seats[count]=names;
 			count++;
 			System.out.println("Your Booking is confirmed:"+names);
