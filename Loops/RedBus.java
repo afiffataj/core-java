@@ -46,9 +46,9 @@ class RedBus{
 	}
 	}
 	
-	static void shiftThenDelete(int seatNumber){ //2
+	static void shiftThenDelete(int seatNumber){ 
 		
-		int index=seatNumber-1;//1
+		int index=seatNumber-1;
 		for(int i=index;i<=count-1;i++){
 			seats[i]=seats[i+1];
 		}
