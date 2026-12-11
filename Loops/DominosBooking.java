@@ -20,6 +20,7 @@ class DominosBooking{
 		}
 		
 		static void updateSeats(int seatNumber,String newName){
+			System.out.println("----Before updateName----");
 			if(seatNumber!=0 && seatNumber<=10){
 			int index=seatNumber-1;
 			seats[index]=newName;
@@ -27,6 +28,7 @@ class DominosBooking{
 			}else{
 			   System.out.println("Your seatNumber is not updated");
 			}
+			 System.out.println("----After updateName----");
 		}
 
         static void deleteSeat(int seatNumber){	
