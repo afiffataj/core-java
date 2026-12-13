@@ -23,6 +23,7 @@ class SugamaBusRunner{
 		System.out.println("----Shift Then Delete----");
         SugamaBus.shiftThenDelete(2);
 		SugamaBus.getBookedSeats();
+		
 	}
 }
 		
