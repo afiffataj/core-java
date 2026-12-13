@@ -18,7 +18,7 @@ class SugamaBus{
 			int a=i+1;
 			System.out.println(a+"----"+seats[i]);
 		}
-}
+     }
      static void updateName(int seatNumber,String newName){
 		 System.out.println("----Before updateName----");
 		 if(seatNumber!=0 && seatNumber<=36){
