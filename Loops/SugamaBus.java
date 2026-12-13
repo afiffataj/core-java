@@ -54,6 +54,7 @@ class SugamaBus{
 		}
 		seats[count-1]=null;
 	}
+	
 }
 
 
