@@ -1,7 +1,7 @@
  class States{
 	static String[] namesOfStates(String statesNames){
 		
-		//1
+	//1
     String andhraPradesh[] = {"Alluri Sitharama Raju", "Anakapalli",
 	"Ananthapuramu", "Annamayya", "Bapatla", "Chittoor", 
 	"Dr. B.R. Ambedkar Konaseema", "East Godavari", "Eluru", "Guntur",
@@ -222,61 +222,89 @@
 	
 	if(statesNames == "andhraPradesh"){
     return andhraPradesh;
-}else if(statesNames == "arunachalPradesh"){
+    }
+	else if(statesNames == "arunachalPradesh"){
     return arunachalPradesh;
-}else if(statesNames == "assam"){
+    }
+	else if(statesNames == "assam"){
     return assam;
-}else if(statesNames == "bihar"){
+    }
+	else if(statesNames == "bihar"){
     return bihar;
-}else if(statesNames == "chhattisgarh"){
+    }
+	else if(statesNames == "chhattisgarh"){
     return chhattisgarh;
-}else if(statesNames == "goa"){
+    }
+	else if(statesNames == "goa"){
     return goa;
-}else if(statesNames == "gujarat"){
+    }
+	else if(statesNames == "gujarat"){
     return gujarat;
-}else if(statesNames == "haryana"){
+    }
+	else if(statesNames == "haryana"){
     return haryana;
-}else if(statesNames == "himachalPradesh"){
+    }
+	else if(statesNames == "himachalPradesh"){
     return himachalPradesh;
-}else if(statesNames == "jharkhand"){
+    }
+	else if(statesNames == "jharkhand"){
     return jharkhand;
-}else if(statesNames == "karnataka"){
+    }
+	else if(statesNames == "karnataka"){
     return karnataka;
-}else if(statesNames == "kerala"){
+    }
+	else if(statesNames == "kerala"){
     return kerala;
-}else if(statesNames == "madhyaPradesh"){
+    }
+	else if(statesNames == "madhyaPradesh"){
     return madhyaPradesh;
-}else if(statesNames == "maharashtra"){
+    }
+	else if(statesNames == "maharashtra"){
     return maharashtra;
-}else if(statesNames == "manipur"){
+    }
+	else if(statesNames == "manipur"){
     return manipur;
-}else if(statesNames == "meghalaya"){
+    }
+	else if(statesNames == "meghalaya"){
     return meghalaya;
-}else if(statesNames == "mizoram"){
+    }
+	else if(statesNames == "mizoram"){
     return mizoram;
-}else if(statesNames == "nagaland"){
+    }
+	else if(statesNames == "nagaland"){
     return nagaland;
-}else if(statesNames == "odisha"){
+    }
+	else if(statesNames == "odisha"){
     return odisha;
-}else if(statesNames == "punjab"){
+    }
+	else if(statesNames == "punjab"){
     return punjab;
-}else if(statesNames == "rajasthan"){
+    }
+	else if(statesNames == "rajasthan"){
     return rajasthan;
-}else if(statesNames == "sikkim"){
+    }
+	else if(statesNames == "sikkim"){
     return sikkim;
-}else if(statesNames == "tamilNadu"){
+    }
+	else if(statesNames == "tamilNadu"){
     return tamilNadu;
-}else if(statesNames == "telangana"){
+    }
+	else if(statesNames == "telangana"){
     return telangana;
-}else if(statesNames == "tripura"){
+    }
+	else if(statesNames == "tripura"){
     return tripura;
-}else if(statesNames == "uttarPradesh"){
+    }
+	else if(statesNames == "uttarPradesh"){
     return uttarPradesh;
-}else if(statesNames == "uttarakhand"){
+    }
+	else if(statesNames == "uttarakhand"){
     return uttarakhand;
-}else if(statesNames == "westBengal"){
+    }
+	else if(statesNames == "westBengal"){
     return westBengal;
-}else{
+    }
+	else{
     System.out.println("Invalid State Name");
     return null;
 }
