@@ -14,7 +14,7 @@ class BMTCBus{
 	}
 	
 	static void getBookedSeats(){
-		for(int i=0;i<count;i++){
+		for(int i=0;i<39;i++){
 			System.out.println(seats[i]);
 		}
 	}
