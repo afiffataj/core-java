@@ -24,6 +24,7 @@ class DominosBookingRunner{
 	  System.out.println("----Shift Than delete----");
         DominosBooking.shiftThanDelete(3);
 		DominosBooking.getBookingSeats();
+		
 	}
 }
 		
