@@ -15,7 +15,6 @@ class BMTCBusRunner{
 		BMTCBus.getBooking("h");
 		
 		BMTCBus.getBookedSeats();
-		
 	}
 }
 		
