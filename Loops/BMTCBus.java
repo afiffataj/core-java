@@ -18,4 +18,5 @@ class BMTCBus{
 			System.out.println(seats[i]);
 		}
 	}
+	
 }
