@@ -23,6 +23,7 @@ class RedBusRunner{
 		System.out.println("----Shift Then Delete----");
         RedBus.shiftThenDelete(2);
 		RedBus.getBookedSeats();
+		
 	}
 }
 		
