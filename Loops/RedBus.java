@@ -1,4 +1,5 @@
 class RedBus{
+	
 	static String[] seats=new String[36];
 	static int count=0;
 	
