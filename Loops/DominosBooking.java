@@ -1,4 +1,5 @@
 class DominosBooking{
+	
     static String[] seats=new String[10];
 	static int count=0;
 	
