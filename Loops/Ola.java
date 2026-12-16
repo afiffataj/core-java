@@ -1,5 +1,4 @@
 class Ola{
-		
 		static String[] seats=new String[4];
 		static int count=0;
 		
