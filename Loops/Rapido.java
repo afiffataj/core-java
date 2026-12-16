@@ -1,5 +1,4 @@
 class Rapido{
-	
 	static String[] seats=new String[12];
 	static int count=0;
 	
