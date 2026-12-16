@@ -20,6 +20,7 @@ class UberRunner{
 		
 		Uber.rename(3,"Haruu");
 		Uber.getBookedSeats();
+		
 	}
 }
 		
