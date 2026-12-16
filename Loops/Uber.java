@@ -1,5 +1,4 @@
 class Uber{
-	
 	static String[] seats=new String[8];
 	static int count=0;
 	
