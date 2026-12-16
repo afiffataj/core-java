@@ -20,7 +20,6 @@ class RapidoRunner{
 		
 		Rapido.rename(3,"Haruu");
 		Rapido.getBookedSeats();		
-		
 	}
 }
 		
