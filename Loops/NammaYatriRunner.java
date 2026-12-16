@@ -14,6 +14,7 @@ class NammaYatriRunner{
 		
 		NammaYatri.rename(1,"Haruu");
 		NammaYatri.getBookedSeats();
+		
 	}
 }
 		
