@@ -14,6 +14,7 @@ class TravelRunner{
 		
 		Travel.rename(0,"Haruu");
 		Travel.getBookedSeats();
+		
 	}
 }
 		
