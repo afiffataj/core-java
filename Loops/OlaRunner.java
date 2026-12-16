@@ -15,7 +15,6 @@ class OlaRunner{
 		
 		Ola.rename(2,"Aman");
 		Ola.getBookedSeats();
-		
 	}
 }
 		
