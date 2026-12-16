@@ -1,5 +1,4 @@
 class NammaYatri{
-	
 	static String[] seats=new String[3];
 	static int count=0;
 	
