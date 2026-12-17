@@ -3,5 +3,6 @@ class CricketRunner{
 		
 		Cricket.cricketTeam("INDIA");
 		Cricket.cricketTeam("Rohit",45);
+		
 	}
 }
