@@ -3,6 +3,7 @@ class Cricket{
 	static String cricketTeam(String teamName){
 	System.out.println("cricketTeam="+teamName);
 	return teamName;
+	
 	}
 	
 	
