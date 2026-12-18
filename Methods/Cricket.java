@@ -1,7 +1,8 @@
 class Cricket{
 	
-	static void cricketTeam(String teamName){
+	static String cricketTeam(String teamName){
 	System.out.println("cricketTeam="+teamName);
+	return teamName;
 	}
 	
 	static void cricketTeam(String capationName,int jersyNumber){
