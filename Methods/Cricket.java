@@ -5,6 +5,7 @@ class Cricket{
 	return teamName;
 	}
 	
+	
 	static void cricketTeam(String capationName,int jersyNumber){
 	System.out.println(capationName);
 	System.out.println(jersyNumber);
