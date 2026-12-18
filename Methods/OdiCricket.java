@@ -2,7 +2,7 @@ class OdiCricket{
 	
 	static void cricketTeam(String teamName){
 	System.out.println("cricketTeam="+teamName);
-	cricketTeam("dhoni" ,  7);
+	cricketTeam("dhoni" , 7);
 	
 	}
 	
