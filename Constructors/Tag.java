@@ -1,6 +1,6 @@
 class Tag{
 	
-	//static int price;
+	static int price;
 	
 	Tag(){
 		System.out.println("it contains constructor tag");
