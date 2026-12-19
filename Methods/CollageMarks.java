@@ -1,4 +1,4 @@
-class CollageMarks{
+class CollageeMarks{
 	public static void main(String[] args){
 		
 		System.out.println("Marks for 1 subject");
