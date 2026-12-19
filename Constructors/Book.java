@@ -34,7 +34,7 @@ class Book{
 		System.out.println("the totalPrice of Book="+totalPrice);
 	}
 	
-	/*static void isBookAvailable(){
+	static void isBookAvailable(){
 		System.out.println("Yes Book is available");
-	}*/
+	}
 }
