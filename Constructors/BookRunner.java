@@ -1,7 +1,7 @@
 class BookRunner{
 	public static void main(String[] args){
 		
-		Book.isBookAvailable();
+		//Book.isBookAvailable();
 		
 		new Book();
 		new Book("Attract");		
