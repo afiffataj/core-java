@@ -9,5 +9,6 @@ class ToyRunner{
 		new Toy('M',false,15658);		
 		new Toy(98967859l,95,12.6d,99.7f);		
 		new Toy("Ram",600);
+		
 	}
 }
