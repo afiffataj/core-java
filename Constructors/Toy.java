@@ -1,5 +1,6 @@
 class Toy{
 	
+	
 	Toy(){
 		System.out.println("the constuctor is created");
 	}
