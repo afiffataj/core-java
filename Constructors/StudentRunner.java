@@ -4,7 +4,6 @@ class StudentRunner {
         Student.theStudentDetailsPresent();
 
         new Student();
-
         new Student(450);
         new Student(20, true);
         new Student(101, 89.5d, 'A');
