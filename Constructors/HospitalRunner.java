@@ -4,7 +4,6 @@ class HospitalRunner {
         Hospital.theHospitalPresent();
 
         new Hospital();
-
         new Hospital(250);
         new Hospital(500, true);
         new Hospital(75, 4.8d, 'H');
