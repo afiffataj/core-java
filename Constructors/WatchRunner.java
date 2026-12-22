@@ -4,7 +4,6 @@ class WatchRunner {
         Watch.theWatchBrandPresent();
 
         new Watch();
-
         new Watch(5000);
         new Watch(48, true);
         new Watch(2, 1.8d, 'W');
