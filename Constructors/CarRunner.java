@@ -4,7 +4,6 @@ class CarRunner {
         Car.theCarBrandPresent();
 
         new Car();
-
         new Car(850000);
         new Car(5, true);
         new Car(25, 180.5d, 'C');
