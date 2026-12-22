@@ -4,7 +4,6 @@ class BikeRunner{
 		Bike.theBikeBrandPresent();
 		
 		new Bike();
-		
 		new Bike(9100);
 		new Bike(900,true);
 		new Bike(629,935.5d,'A');
