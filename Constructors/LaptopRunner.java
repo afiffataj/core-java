@@ -4,7 +4,6 @@ class LaptopRunner {
         Laptop.theLaptopBrandPresent();
 
         new Laptop();
-
         new Laptop(65000);
         new Laptop(16, true);
         new Laptop(512, 1.8d, 'L');
