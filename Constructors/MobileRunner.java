@@ -4,7 +4,6 @@ class MobileRunner {
         Mobile.theMobileBrandPresent();
 
         new Mobile();
-
         new Mobile(25000);
         new Mobile(256, true);
         new Mobile(5000, 6.7d, 'M');
