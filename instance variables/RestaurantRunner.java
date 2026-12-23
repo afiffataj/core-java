@@ -12,7 +12,6 @@ class RestaurantRunner{
 		System.out.println(obj1.category);
 		
 		System.out.println(Restaurant.hotelId);
-		
 		Restaurant obj2=new Restaurant();
 		System.out.println(obj2.rating);		
 		System.out.println(obj2.foodPrice);
@@ -22,7 +21,6 @@ class RestaurantRunner{
 		System.out.println(obj2.category);
 		
 		System.out.println(Restaurant.hotelId);
-		
 		Restaurant obj3=new Restaurant();
 		System.out.println(obj3.rating);		
 		System.out.println(obj3.foodPrice);
@@ -32,7 +30,6 @@ class RestaurantRunner{
 		System.out.println(obj3.category);
 		
 		System.out.println(Restaurant.hotelId);
-		
 		Restaurant obj4=new Restaurant();
 		System.out.println(obj4.rating);		
 		System.out.println(obj4.foodPrice);
@@ -42,7 +39,6 @@ class RestaurantRunner{
 		System.out.println(obj4.category);
 		
 		System.out.println(Restaurant.hotelId);
-		
 		Restaurant obj5=new Restaurant();
 		System.out.println(obj5.rating);		
 		System.out.println(obj5.foodPrice);
