@@ -2,7 +2,6 @@ class DollRunner{
 	public static void main(String[] args){
 		
 		System.out.println(Doll.brand);
-		
 		Doll obj1=new Doll();
 		System.out.println(obj1.color);
 		System.out.println(obj1.price);
@@ -10,7 +9,6 @@ class DollRunner{
 		System.out.println(obj1.shape);
 		System.out.println(obj1.productNo);
 		System.out.println(obj1.size);
-		
 		
 		Doll obj2=new Doll();
 		System.out.println(obj2.color);
