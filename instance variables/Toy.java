@@ -1,4 +1,4 @@
-class Toy{
+class Toy {
 	
 	static String brand="Shumee";
 	
