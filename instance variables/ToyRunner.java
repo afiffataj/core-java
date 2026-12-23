@@ -2,7 +2,6 @@ class ToyRunner{
 	public static void main(String[] args){
 		
 		System.out.println(Toy.brand);
-		
 		Toy obj1=new Toy();
 		System.out.println(obj1.color);
 		System.out.println(obj1.price);
