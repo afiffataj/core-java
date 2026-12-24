@@ -1,6 +1,5 @@
 class WashingMachineRunner{
 	public static void main(String[] args){
-		
 		System.out.println("default value 1");
 		System.out.println(WashingMachine.brand);
 		
