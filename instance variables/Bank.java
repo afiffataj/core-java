@@ -9,7 +9,7 @@ class Bank {
     float balance;
     char accountType;
 
-    Bank() {
+    Bank(){
         System.out.println("the constructor of bank");
     }
 }
