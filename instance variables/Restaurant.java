@@ -9,7 +9,7 @@ class Restaurant{
     short totalTables;
     char category;
 
-    Restaurant() {
+    Restaurant(){
         System.out.println("the constructor of restaurant");
     }
 }
