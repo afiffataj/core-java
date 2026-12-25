@@ -46,5 +46,6 @@ class RestaurantRunner{
 		System.out.println(obj5.location);
 		System.out.println(obj5.totalTables);
 		System.out.println(obj5.category);
+		
 	}
 }
