@@ -1,4 +1,4 @@
-class CollegeRunner {
+class CollegeRunner{
     public static void main(String[] args) {
 
         System.out.println(College.collegeName);
