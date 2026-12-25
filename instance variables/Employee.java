@@ -1,4 +1,4 @@
-class Employee {
+class Employee{
 
     static String companyName = "Infosys";
 
