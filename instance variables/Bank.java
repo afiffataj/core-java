@@ -1,6 +1,6 @@
 class Bank {
 
-    static double interestRate = 7.5;
+    static double interestRate = 7.5d;
 
     int accountNo;
     long customerId;
