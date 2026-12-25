@@ -12,5 +12,5 @@ class WashingMachine{
 
    WashingMachine(){
      System.out.println("WashingMachine has a constructor");
-}
+  }
 }
