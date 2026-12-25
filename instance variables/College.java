@@ -1,4 +1,4 @@
-class College {
+class College{
 
     static String collegeName = "Oxford";
 
