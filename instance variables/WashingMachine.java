@@ -1,4 +1,4 @@
-class WashingMachine{
+class WashingMachine {
 	
 	static String brand="Usha";
 	
