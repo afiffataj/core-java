@@ -1,4 +1,4 @@
-class Bank {
+class Bank{
 
     static double interestRate = 7.5d;
 
