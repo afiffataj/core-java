@@ -1,4 +1,4 @@
-class RestaurantRunner{
+class RestaurantRunner {
 	public static void main(String[] args){
 		
 		System.out.println(Restaurant.hotelId);
