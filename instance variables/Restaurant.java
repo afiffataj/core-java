@@ -1,4 +1,4 @@
-class Restaurant{
+class Restaurant {
 
     static int hotelId = 101;
 
