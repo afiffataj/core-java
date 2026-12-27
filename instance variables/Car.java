@@ -1,4 +1,4 @@
-class Car {
+class Car{
 
     static String brand = "Toyota";
 
