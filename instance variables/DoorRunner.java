@@ -24,5 +24,6 @@ class DoorRunner{
 		
 		System.out.println("Object 8");
 		Door door8=new Door("Maroon",8934,190.7d,904.22f,56765l,"Yay",'H',98);
+		
 	}
 }
