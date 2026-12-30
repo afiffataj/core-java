@@ -1,4 +1,4 @@
-class Belt {
+class Belt{
 
     String brand;
     String color;
