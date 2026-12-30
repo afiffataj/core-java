@@ -1,4 +1,4 @@
-class JacketRunner{
+class JacketRunner {
 	public static void main(String[] args){
 		
 		 Jacket j1=new Jacket("Blue",9877,459.5d);
