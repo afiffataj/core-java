@@ -1,4 +1,4 @@
-class PillowRunner{
+class PillowRunner {
 	public static void main(String[] args){
 		
 		Pillow p1=new Pillow("Red",566,35.6d,99.7f,876548l,"Usha",'H');
