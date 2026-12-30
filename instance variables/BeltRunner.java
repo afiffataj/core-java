@@ -1,4 +1,4 @@
-class BeltRunner {
+class BeltRunner{
     public static void main(String[] args) {
 		
         System.out.println("object 1");
