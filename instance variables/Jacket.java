@@ -1,4 +1,4 @@
-class Jacket{
+class Jacket {
 	
 	String color;
 	int price;
