@@ -1,4 +1,4 @@
-class Fan{
+class Fan {
 	
 	String brand;
 	String color;
