@@ -1,4 +1,4 @@
-class FanRunner{
+class FanRunner {
 	public static void main(String[] args){
 		
 		Fan f1=new Fan("usha","Green",900,45,'g');
