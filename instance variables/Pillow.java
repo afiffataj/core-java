@@ -1,4 +1,4 @@
-class Pillow{
+class Pillow {
 	
 	String color;
 	int price;
