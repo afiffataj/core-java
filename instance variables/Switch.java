@@ -1,4 +1,4 @@
-class Switch{
+class Switch {
 	
 	String capacity;
 	int noOfPlugs;
