@@ -1,4 +1,4 @@
-class SwitchRunner{
+class SwitchRunner {
 	public static void main(String[] args){
 		
 		Switch s1=new Switch("low",4,787,98.5d,true);
