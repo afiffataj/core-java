@@ -1,4 +1,4 @@
-class Refrigerator{
+class Refrigerator {
 
 	String brand;
 	double price;
