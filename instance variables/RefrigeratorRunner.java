@@ -1,4 +1,4 @@
-class RefrigeratorRunner{
+class RefrigeratorRunner {
 	public static void main(String[] args){
 
 		Refrigerator obj1 = new Refrigerator("LG", 25000.50, true, "Silver", 260.5f, 2, 'A', 4001L);
